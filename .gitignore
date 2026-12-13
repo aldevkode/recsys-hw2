@@ -1,0 +1,30 @@
+# данные и артефакты (не коммитим)
+data/
+artifacts/
+*.gz
+*.tar.gz
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.cbm
+*.pt
+*.pth
+catboost_info/
+
+# окружение
+.venv/
+venv/
+env/
+
+# кеши
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+*.log
+
+# локальное
+.DS_Store
+.idea/
+.vscode/

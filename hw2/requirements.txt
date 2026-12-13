@@ -1,0 +1,14 @@
+numpy==2.4.6
+pandas==3.1.2
+pyarrow
+scipy==1.17.1
+scikit-learn==1.9.1
+torch==2.15.0
+implicit==0.7.3
+sentence-transformers==6.3.0
+transformers==5.27.0
+catboost==1.2.10
+matplotlib==3.11.2
+tqdm
+ipykernel
+nbconvert==7.17.2
